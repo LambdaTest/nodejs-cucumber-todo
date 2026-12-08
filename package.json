@@ -12,6 +12,6 @@
   "devDependencies": {
     "@cucumber/cucumber": "^12.2.0",
     "cucumber-assert": "1.0.4",
-    "selenium-webdriver": "4.38.0"
+    "selenium-webdriver": "4.54.0"
   }
 }
