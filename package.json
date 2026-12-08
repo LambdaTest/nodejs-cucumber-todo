@@ -10,7 +10,7 @@
     "parallel": "CONFIG_FILE=parallel ./scripts/cucumber-runner.js features/todo.feature"
   },
   "devDependencies": {
-    "@cucumber/cucumber": "^12.2.0",
+    "@cucumber/cucumber": "^13.3.0",
     "cucumber-assert": "1.0.4",
     "selenium-webdriver": "4.54.0"
   }
